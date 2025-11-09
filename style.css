@@ -1,0 +1,358 @@
+:root {
+    --primary-color: white;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-size: 18px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.main-container {
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+}
+
+.bg-main-desktopb {
+    background-image: url(images/bg-main-desktop.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+/* #data-side {
+    display: none;
+} */
+
+.cards-con {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin-left: 50%;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-card-front {
+    background-image: url(/images/bg-card-front.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 230px;
+    width: 450px;
+    border-radius: 0.5rem;
+}
+
+.bg-card-back {
+    background-image: url(/images/bg-card-back.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 230px;
+    width: 450px;
+    border-radius: 0.5rem;
+    margin-left: 40%;
+}
+
+#data-side {
+    width: 70%;
+    height: 100%;
+    background-color: white;
+    z-index: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#success {
+    width: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-left: 10rem;
+    display: none;
+}
+
+.success-h2 {
+    margin-top: 1rem;
+}
+
+.success-p {
+    margin-top: 0.5rem;
+    color: hsl(212, 12%, 71%);
+}
+
+.success-con {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.data-con {
+    width: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1.5rem;
+}
+
+.cards-info-con {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 300px;
+}
+
+.card-holder-input,
+.card-number-input {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.cards-expire-date-con {
+    display: flex;
+    gap: 1rem;
+    width: 300px;
+}
+
+.card-expire-date-input {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+#mm-input,
+#yy-input {
+    width: 50px;
+    height: 40px;
+    border-radius: 0.2rem;
+    border: solid hsl(270, 3%, 87%);
+    padding-left: 5px;
+}
+
+#input-name,
+#input-card-no {
+    width: 280px;
+    height: 40px;
+    padding-left: 5px;
+    border: solid hsl(270, 3%, 87%);
+    border-radius: 0.2rem;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+#input-name:focus,
+#input-card-no:focus,
+#mm-input:focus,
+#yy-input:focus,
+#input-cvc:focus {
+    outline: none;
+    border: solid 2px hsl(90, 76%, 36%);
+}
+
+.cvc-text {
+    margin-bottom: 0.5rem;
+}
+
+.card-cvc {
+    display: flex;
+    flex-direction: column;
+}
+
+#input-cvc {
+    width: 110px;
+    border-radius: 0.2rem;
+    height: 40px;
+    border: solid hsl(270, 3%, 87%);
+    padding-left: 5px;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.btn-div {
+    width: 300px;
+}
+
+.btn {
+    width: 280px;
+    height: 40px;
+    background-color: hsl(278, 68%, 11%);
+    color: hsl(0, 100%, 100%);
+    border: none;
+    border-radius: 0.2rem;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 17px;
+}
+
+.btn2 {
+    width: 280px;
+    height: 40px;
+    background-color: hsl(278, 68%, 11%);
+    color: hsl(0, 100%, 100%);
+    border: none;
+    border-radius: 0.2rem;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 17px;
+    margin-top: 2rem;
+}
+
+button:hover {
+    background-color: hsl(278, 94%, 30%);
+    cursor: pointer;
+}
+
+/* first-card-content section */
+.bg-card-front {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.front-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.logo-f {
+    width: 80px;
+    margin: 0.5rem 0 1rem 0.5rem;
+}
+
+.front-card-no {
+    font-size: 30px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    width: 400px;
+    color: hsl(0, 100%, 100%);
+    margin-bottom: -0.1rem;
+}
+
+.name-expire-date-con {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: -0.2rem;
+    color: hsl(0, 100%, 100%);
+}
+
+.name,
+.expire-no {
+    font-size: 18px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+#cvc-error,
+#name-error,
+#card-error,
+#date-error {
+    color: hsl(0, 100%, 66%);
+    font-size: 10px;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+/* second-card-content section */
+.bg-card-back {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cvv-no {
+    margin-left: 18rem;
+    color: hsl(0, 100%, 100%);
+}
+
+/* @media query section */
+@media (max-width:375px) {
+    body {
+        font-size: 12px;
+        height: 100vh;
+        margin: 0;
+        padding: 0;
+    }
+
+    .main-container {
+        width: 100%;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        margin: 0;
+    }
+
+    .bg-main-desktopb {
+        background-image: url(/images/bg-main-mobile.png);
+        width: 100%;
+        height: 100%;
+    }
+
+    .cards-con {
+        display: flex;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .bg-card-front {
+        height: 115px;
+        width: 200px;
+        margin-left: 0%;
+    }
+
+    .bg-card-back {
+        height: 115px;
+        width: 200px;
+    }
+
+    #data-side {
+        width: 100%;
+    }
+
+    .data-con {
+        width: 200px;
+        display: flex;
+    }
+
+    .logo-f {
+        width: 40px;
+    }
+
+    .front-card-no {
+        font-size: 15px;
+    }
+
+    .name,
+    .expire-no {
+        font-size: 9px;
+    }
+
+    .cvv-no {
+        margin-left: 9rem;
+    }
+}

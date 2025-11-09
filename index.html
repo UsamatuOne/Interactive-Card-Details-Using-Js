@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Card Deatails Using Js</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <div class="bg-main-desktopb">
+            <div class="cards-con">
+
+                <div class="bg-card-front">
+                    <div class="front-card-content">
+                        <img src="images/card-logo.svg" class="logo-f">
+                        <h1 class="front-card-no">
+                            0000 0000 0000 0000
+                        </h1>
+                        <div class="name-expire-date-con">
+                            <h2 class="name">
+                                ****
+                            </h2>
+                            <h3 class="expire-no">
+                                00/000
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-card-back">
+                    <h3 class="cvv-no">000</h3>
+                </div>
+            </div>
+        </div>
+
+        <form id="data-side" action="/">
+            <div class="data-con">
+                <div class="cards-info-con">
+
+                    <div class="card-holder-input">
+                        <label for="input-name">CARDHOLDER NAME</label>
+                        <input type="text" placeholder="e.g. Usama Muhammad Haruna" id="input-name">
+                        <span id="name-error"></span>
+                    </div>
+
+                    <div class="card-number-input">
+                        <label for="input-card-no">CARD NUMBER</label>
+                        <input type="text" placeholder="e.g, 1234 5678 9123 0000" id="input-card-no">
+                        <span id="card-error"></span>
+                    </div>
+                </div>
+
+                <div class="cards-expire-date-con">
+                    <div class="card-expire-input">
+                        <h4>
+                            EXP.DATE (MM/YY)
+                        </h4>
+
+                        <div class="card-expire-date-input">
+                            <input type="text" placeholder="MM" id="mm-input">
+                            <input type="text" placeholder="YY" id="yy-input">
+                        </div>
+                        <span id="date-error"></span>
+                    </div>
+
+                    <div class="card-cvc">
+                        <h4 class="cvc-text">CVV</h4>
+                        <input type="text" placeholder="e.g. 123" id="input-cvc">
+                        <span id="cvc-error"></span>
+                    </div>
+
+                </div>
+                <div class="btn-div">
+                    <button class="btn" type="
+                    submit">Confirm</button>
+                </div>
+            </div>
+
+        </form>
+        <form id="success">
+            <div class="success-con">
+                <img src="images/icon-complete.svg">
+                <h2 class="success-h2">THANK YOU!</h2>
+                <P class="success-p">
+                    We've added your card details
+                </P>
+                <button class="btn2" type="submit">continue</button>
+            </div>
+        </form>
+    </div>
+
+
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
